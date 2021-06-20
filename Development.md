@@ -7,7 +7,7 @@ This project utilizes a **Clean Architecture** and **MVVM** architecture pattern
 
 ## Network Requesting
 
-The **Retrofit** API was utilized for calling the Chuck Norris Fact API (https://api.chucknorris.io/). I've also decided to implement a "filter fact by category" functionality, taking advantage of the API's already existing querying option: https://api.chucknorris.io/jokes/random?category={category}.
+The **Retrofit** lib was utilized for calling the Chuck Norris Fact API (https://api.chucknorris.io/). I've also decided to implement a "filter fact by category" functionality, taking advantage of the API's already existing querying option: https://api.chucknorris.io/jokes/random?category={category}.
 
 
 ## Database management
