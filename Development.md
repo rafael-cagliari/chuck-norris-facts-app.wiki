@@ -28,8 +28,7 @@ The Facts List screen uses a Recycler View to display all Chuck Norris Facts sto
 
 Clicking the Search Fact button retrieves a new fact from the API. The selected fact category is shown bellow the button. Clicking Add to List adds the fact to the Database. You can click the filter icon on the menu tab for changing categories, it calls another fragment, a bottom sheet dialog. Both the fragments use the shame shared viewmodel.
 
-<p><img src="https://im4.ezgif.com/tmp/ezgif-4-5a329877a4e0.gif" alt="" width="350"></p>
-
+<p><img src="https://user-images.githubusercontent.com/59263016/122783444-f3584b80-d287-11eb-98b9-e5d59df73b41.gif" alt="" width="350"></p>
 
 ## Testing
 
