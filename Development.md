@@ -22,7 +22,7 @@ All Retrofit and RoomDB calls were made async through **RXJava**, using the Sing
 
 The Facts List screen uses a Recycler View to display all Chuck Norris Facts stored in the Database. Each item contains the facts's category, a delete and share button, which allows you to send that fact to a friend. The font size is automatically adjusted based on the number of characters (>80).
  
-<p><img src="https://scontent.fcpq2-1.fna.fbcdn.net/v/t1.15752-9/204876801_491232558626792_6830159115681075662_n.png?_nc_cat=101&ccb=1-3&_nc_sid=ae9488&_nc_ohc=E8ajgbMy6TMAX8UDF-H&_nc_ht=scontent.fcpq2-1.fna&oh=696c78614a3f81b6e468ed99323de9f3&oe=60D3DB9B" alt="" width="350"></p>
+<p><img src="https://user-images.githubusercontent.com/59263016/123322057-29a4fd80-d50a-11eb-960a-9eec463e2667.png" alt="" width="350"></p>
 
 ## UI: Fact Search Screen
 
